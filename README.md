@@ -18,6 +18,12 @@
 
 [Репозиторий](https://github.com/Berdichevski/DormServices) · [Примеры запросов к API](https://github.com/Berdichevski/DormServices/blob/master/docs/api-examples.http)
 
+### Контроль автоцистерн
+
+Приложение на Python распознаёт автоцистерны в видеопотоке, показывает события на веб-панели и отправляет уведомления в Telegram. Тесты проверяют детектор, обработку видео и отправку уведомлений.
+
+[Репозиторий](https://github.com/Berdichevski/kontrol-avtocistern) · [Тесты](https://github.com/Berdichevski/kontrol-avtocistern/tree/main/tests)
+
 ## Тестирование
 
 В SeatLock проверяю, что после оплаты приходит билет, после возврата место снова можно купить, а повтор запроса не создаёт ещё один заказ. Есть отдельный тест на PostgreSQL: из 20 одновременных попыток занять одно место успешна только одна.
