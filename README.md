@@ -29,3 +29,9 @@
 В SeatLock проверяю, что после оплаты приходит билет, после возврата место снова можно купить, а повтор запроса не создаёт ещё один заказ. Есть отдельный тест на PostgreSQL: из 20 одновременных попыток занять одно место успешна только одна.
 
 [Сценарии и команды запуска](https://github.com/Berdichevski/SeatLock/blob/main/docs/TESTING.md) · [Тесты API](https://github.com/Berdichevski/SeatLock/blob/main/tests/api/test_booking_flow.py) · [Тест бронирования](https://github.com/Berdichevski/SeatLock/blob/main/tests/integration/test_concurrent_booking.py)
+
+### Практика Naumen
+
+В 2026 году прошёл курс Naumen «Контроль качества ПО». В Postman собрал коллекции для проверки REST API Яндекс Диска. В Apache JMeter настроил нагрузочный сценарий на 10 виртуальных пользователей и проверил цепочку создания, поиска и редактирования пользователя.
+
+[QA-портфолио курса Naumen](https://github.com/Berdichevski/naumen-qa-portfolio)
